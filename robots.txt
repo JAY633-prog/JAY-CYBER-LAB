@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jay633-prog.github.io/JAY-CYBER-LAB/sitemap.xml
