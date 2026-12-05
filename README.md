@@ -1,48 +1,54 @@
-JAY CYBER LAB V6.0
+🛡️ JAY CYBER LAB
 
 LEARN AND PROTECT
 
-Created by JAY
+Created by JAY | Sierra Leone 🇸🇱
 
-JAY CYBER LAB is a Python-based cybersecurity learning toolkit designed to help beginners understand basic defensive security concepts through practical exercises.
+JAY CYBER LAB is a beginner-friendly Python cybersecurity learning project focused on defensive security, file protection, monitoring, backup and recovery.
 
-Features
+🚀 Features
 
-- File security checks
-- File hashing
-- File monitoring
-- Baseline checking
-- Security alerts
-- Report generation and management
-- System testing
+- File Security
+- Security Monitoring
+- Reports and Logs
+- Dashboards
+- Backup and Recovery
+- Python Security Lessons
 
-Requirements
+🎯 Our Mission
 
+To make cybersecurity education easier for beginners and encourage safe digital practices.
+
+💻 Requirements
+
+- Android device or compatible computer
 - Python 3
-- Android with Termux or another compatible Python environment
+- Termux (for Android users)
 
-Installation
+📥 Installation
 
-1. Download the JAY CYBER LAB V6 package.
-2. Extract the ZIP archive.
-3. Open the extracted project folder in Termux.
-4. Run the main Python launcher:
+Clone the repository:
 
-python jay_cyber_lab_v6.py
+git clone https://github.com/JAY633-prog/JAY-CYBER-LAB.git
 
-Project Purpose
+Enter the project folder:
 
-The purpose of this project is to encourage cybersecurity education, responsible technology use, and defensive security awareness.
+cd JAY-CYBER-LAB
 
-Important Notice
+Run a Python lesson or launcher using Python 3.
 
-JAY CYBER LAB is an educational project. It is not a replacement for professional antivirus software or a complete enterprise security solution.
+⚠️ Safety Notice
 
-Use the tools only on devices and files you own or have permission to test.
+This project is intended for educational and defensive cybersecurity learning.
 
-Developer
+Only use its tools on devices, files and systems you own or have permission to examine.
 
-JAY
-Project: JAY CYBER LAB
-Version: 6.0
-Tagline: LEARN AND PROTECT
+🌍 Official Website
+
+https://jay633-prog.github.io/JAY-CYBER-LAB/
+
+👨‍💻 Creator
+
+Created by JAY in Sierra Leone.
+
+LEARN • PRACTICE • STAY SAFE
